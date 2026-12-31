@@ -1,6 +1,5 @@
-# Kala (`Kala-X01`)
-
-Aplikasi Android lokal untuk menyimpan pesan, catatan, foto, video, dan musik dalam kapsul waktu tersegel. Terinspirasi dari plugin Time Capsule di Serpantinum, lalu diperluas untuk Android dengan penyimpanan media terisolasi, enkripsi di perangkat, dan segel waktu ketat.
+# Kala
+Aplikasi Android lokal untuk menyimpan pesan, catatan, foto, video, dan musik dalam kapsul waktu tersegel. Diperluas untuk Android dengan penyimpanan media terisolasi, enkripsi di perangkat, dan segel waktu ketat.
 
 ## Fitur Utama
 
